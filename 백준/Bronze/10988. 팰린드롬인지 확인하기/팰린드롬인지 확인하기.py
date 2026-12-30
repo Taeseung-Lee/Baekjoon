@@ -18,3 +18,7 @@ name = input().strip()
 
 a = Pal(name)
 print(a.isPal())
+
+# 더 간결한 코드: 뒤집은 문자열과 비교
+# word = input().strip()
+# print(1 if word == word[::-1] else 0)
